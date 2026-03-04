@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Translator App</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+        }
+
+        .container {
+            background: white;
+            width: 420px;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        select,
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            font-size: 14px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: #667eea;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #5a67d8;
+        }
+
+        .result {
+            margin-top: 20px;
+            padding: 10px;
+            background: #f3f3f3;
+            border-radius: 8px;
+            min-height: 40px;
+        }
+
+        .loading {
+            text-align: center;
+            font-size: 14px;
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>🌍 Translator</h2>
+
+        <select class="select-from">
+            <option value="uz">Ozbek Til</option>
+            <option value="ru">Rus Til</option>
+            <option value="en">Ingliz Til</option>
+            <option value="kz">Qazaq Til</option>
+            <option value="tj">Tojik Til</option>
+        </select>
+
+        <input class="input-text" type="text" placeholder="Enter your text">
+
+        <select class="select-to">
+            <option value="ru">Rus Til</option>
+            <option value="uz">Ozbek Til</option>
+            <option value="en">Ingliz Til</option>
+            <option value="kz">Qazaq Til</option>
+            <option value="tj">Tojik Til</option>
+        </select>
+
+        <button class="btn-req">Translate</button>
+
+        <div class="loading"></div>
+        <div class="result"></div>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+
+</html>
